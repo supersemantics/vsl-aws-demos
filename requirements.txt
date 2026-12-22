@@ -1,0 +1,11 @@
+# Run from this folder:  pip install -r requirements.txt
+# The two adapters, from their GitHub repos (not on PyPI yet).
+vsl-strands @ git+https://github.com/supersemantics/vsl-strands.git
+vsl-agentcore @ git+https://github.com/supersemantics/vsl-agentcore.git
+super-semantics-vsl>=0.5,<0.6
+strands-agents>=1.70.0,<2
+mcp>=2.3,<3
+pytest>=7
+# Optional: evaluate the refund blueprint's Cedar policies with real Cedar
+# (the engine the blueprint's own tests use). Without it, a Python mirror is used.
+cedarpy==4.12.2
