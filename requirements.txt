@@ -2,7 +2,7 @@
 # The two adapters, from their GitHub repos (not on PyPI yet).
 vsl-strands @ git+https://github.com/supersemantics/vsl-strands.git
 vsl-agentcore @ git+https://github.com/supersemantics/vsl-agentcore.git
-super-semantics-vsl>=0.5,<0.6
+super-semantics-vsl>=0.6,<0.7
 strands-agents>=1.70.0,<2
 mcp>=2.3,<3
 pytest>=7

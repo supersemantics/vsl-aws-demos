@@ -17,8 +17,8 @@ Lambda runs:
 
 The state both rules need (what was already refunded, by whom) is read from
 the Verba Ledger, where each refund that went through is recorded. Lambda's
-disk does not outlive the function, so in AWS that ledger is a hosted one
-(``RemoteLedgerStore`` from vsl-core-ledger-client).
+disk does not outlive the function, so in AWS give that ledger a store that
+lasts, such as one backed by a database.
 """
 
 from __future__ import annotations

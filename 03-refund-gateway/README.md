@@ -29,7 +29,7 @@ was already refunded, or that a caller has refunded $285 in three $95 steps.
 
 The state both gates need comes from the Verba Ledger, where each refund that
 went through is recorded. The ledger is the memory Cedar doesn't have. In AWS,
-use a hosted ledger (`RemoteLedgerStore`), because Lambda's disk doesn't persist.
+back the ledger with a database, because Lambda's disk doesn't persist.
 
 ## Results
 
